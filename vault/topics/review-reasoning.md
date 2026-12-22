@@ -14,3 +14,4 @@ added: '2026-08-04'
 - 2026-10-02 [[2609.36484|모델이 아니라 방향을 베낀다]] — RL로 학습된 teacher를 on-policy distillation으로 베낄 때, teacher를 '도착점'이 아니라 '방향'으로 보자는 제안입니다. hidden state 공간에서 base→teacher residual을 teacher보다 더 멀리 extrapolate해서 학생에게 가르치면, 네 가지 base/teacher 조합 모두에서 student가 teacher를 능가합니다.
 - 2026-10-18 [[2610.21601|끝점만 보면 속는다]] — 교사 모델의 RL 학습 전후 정책 변화만 보고 증류하는 기존 방법에 중간 체크포인트를 하나 더 추가해, 그 변화가 일관된 방향이었는지 확인하고 신호를 걸러내는 Waypoint-OPD를 리뷰합니다.
 - 2026-12-10 [[2612.09310|탐색이 꺼지기 전에 막는다]] — teacher 분포를 증폭해 쓰는 reward extrapolation이 왜 가끔 학생 모델을 통째로 망가뜨리는지 추적하고, 학습 전에 entropy 변화를 미리 예측해 위험한 target만 골라 되돌리는 ECOS를 원문 그대로 읽어봤습니다.
+- 2026-12-22 [[2612.12272|크롭이 아니라 해상도였다]] — 영역을 지목하고(grounding) 잘라서(focus) 다시 보는(referring) Thinking With Images가 왜 먹히는지 세 프레임워크·13개 벤치마크로 뜯어본 결과, 그 정체는 추론 능력이 아니라 학습된 해상도 보충 전략이었습니다.
