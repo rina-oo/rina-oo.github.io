@@ -1,0 +1,15 @@
+{
+  "arxiv_id": "2612.32186",
+  "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+  "year": 2026,
+  "authors": [
+    "Ming-Fei Lu",
+    "Xi-Xuan Hao",
+    "Zi-Nuo Li",
+    "Xi-Chong Zhang",
+    "Zhuo Cai"
+  ],
+  "references": [],
+  "citations": [],
+  "fetched": "2026-12-28T09:16:27.189938+09:00"
+}
